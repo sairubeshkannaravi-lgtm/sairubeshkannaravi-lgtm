@@ -1,246 +1,261 @@
-<!-- ⚠️ Find & replace sairubeshkannaravi-lgtm with your real GitHub username (appears in the stats/streak/graph/trophy URLs). -->
-<!-- ⚠️ Replace YOUR_LINKEDIN_SLUG and YOUR_PORTFOLIO_URL with your real links (they were hidden hyperlinks in the PDF). -->
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Rubeshkanna%20Ravichandran&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=AI%20Engineer%20%7C%20Generative%20AI%20%7C%20Agentic%20AI%20%7C%20Data%20Analyst&descAlignY=62&descSize=16" width="100%" alt="Rubeshkanna Ravichandran banner"/>
-
+<!-- ═══════════ 1. HERO BANNER ═══════════ -->
 <div align="center">
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=3000&pause=1000&color=70A5FD&center=true&vCenter=true&width=750&lines=Hi+%F0%9F%91%8B+I'm+Rubeshkanna+Ravichandran;AI+Engineer+%7C+Generative+AI+%7C+Agentic+AI;Data+Analyst+%7C+Power+BI+Developer;IEEE-Published+Researcher" alt="Typing SVG" />
+![Header](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Rubeshkanna%20Ravichandran&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=AI%20Engineer%20%7C%20Generative%20AI%20%26%20Agentic%20AI%20Developer%20%7C%20Data%20Analyst&descAlignY=62&descSize=16)
+
+<!-- ═══════════ 2. TYPING HEADER ═══════════ -->
+<a href="https://github.com/sairubeshkannaravi-lgtm">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=3000&pause=1000&color=70A5FD&center=true&vCenter=true&width=750&lines=Hi+%F0%9F%91%8B+I'm+Rubeshkanna+Ravichandran;AI+Engineer+%40+DigiDARA+Technologies;Generative+AI+%2B+Agentic+AI+Developer;IEEE-Published+Researcher+%7C+Power+BI+Developer" alt="Typing SVG" />
 </a>
 
 <br/>
 
-<img src="https://komarev.com/ghpvc/?username=sairubeshkannaravi-lgtm&label=Profile+Views&color=70a5fd&style=flat-square" alt="Profile views"/>
+[![Profile Views](https://komarev.com/ghpvc/?username=sairubeshkannaravi-lgtm&label=Profile+Views&color=70a5fd&style=flat-square)](https://github.com/sairubeshkannaravi-lgtm)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rubeshkannaravichandran)
+[![Portfolio](https://img.shields.io/badge/Portfolio-70A5FD?style=flat-square&logo=render&logoColor=white)](https://portfolio1-0nk0.onrender.com/)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:sairubeshkannaravi@gmail.com)
+[![IEEE Paper](https://img.shields.io/badge/IEEE-Published-00629B?style=flat-square&logo=ieee&logoColor=white)](https://ieeexplore.ieee.org/document/11200920)
 
 </div>
 
-<br/>
+---
 
+<!-- ═══════════ 3. CODE-BLOCK ABOUT ME ═══════════ -->
 <img align="right" width="380" src="https://raw.githubusercontent.com/abhisheknaiidu/abhisheknaiidu/master/code.gif"/>
 
 ```python
-class Developer:
+class RubeshkannaRavichandran:
     name = "Rubeshkanna Ravichandran"
-    location = "Gobichettipalayam, Erode, Tamil Nadu, India 🇮🇳"
-    role = "AI Engineer @ DigiDARA Technologies"
-    degree = "MCA — K.S.R College of Engineering (2025)"
+    username = "sairubeshkannaravi-lgtm"
+    role = "AI Engineer @ DigiDARA Technologies Pvt. Ltd."
+    location = "Gobichettipalayam, Erode, Tamil Nadu, India"
+    degree = "MCA - K.S.R College of Engineering (2025)"
     languages = ["Tamil", "English"]
 
     stack = [
         "Python", "SQL", "Machine Learning", "Deep Learning",
-        "Generative AI / LLMs", "Power BI", "Flask", "Streamlit",
+        "Generative AI", "LLMs", "Prompt Engineering",
+        "AI Agent Development", "Power BI", "Flask",
     ]
 
     currentlyLearning = [
-        "Agentic AI & AI Agents",
-        "LLM-powered Chatbots & CRM Assistants",
-        "DevOps Fundamentals",
+        "Agentic AI Systems",
+        "LLM-powered Chatbots & Assistants",
+        "AI-powered CRM Solutions",
+        "DevOps",
     ]
 
-    funFact = "I published an IEEE paper on traffic flow prediction 🚦"
+    funFact = "IEEE-published researcher in traffic flow prediction using Mixture of Experts"
 
     def motto(self):
-        return "Turn data into insights, and insights into intelligent systems."
+        return "Transform data into actionable insights and build AI-powered solutions"
 ```
 
 <br clear="right"/>
 
 ---
 
+<!-- ═══════════ 4. TECH BADGES ═══════════ -->
 ## 🛠️ Tech Stack
 
 <div align="center">
 
-**Languages**<br/>
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/>
-<img src="https://img.shields.io/badge/DAX-F2C811?style=flat-square&logo=powerbi&logoColor=black"/>
+**Languages**
 
-**AI / ML & Data Libraries**<br/>
-<img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white"/>
-<img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white"/>
-<img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white"/>
-<img src="https://img.shields.io/badge/Matplotlib-11557C?style=flat-square&logo=plotly&logoColor=white"/>
-<img src="https://img.shields.io/badge/Seaborn-3B7EA1?style=flat-square&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/Generative_AI-8A2BE2?style=flat-square&logo=openai&logoColor=white"/>
-<img src="https://img.shields.io/badge/Prompt_Engineering-FF6F61?style=flat-square&logo=anthropic&logoColor=white"/>
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![DAX](https://img.shields.io/badge/DAX-F2C811?style=flat-square&logo=powerbi&logoColor=black)
 
-**Frameworks**<br/>
-<img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white"/>
-<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white"/>
+**Frameworks & Libraries**
 
-**Cloud & DevOps**<br/>
-<img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white"/>
-<img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white"/>
-<img src="https://img.shields.io/badge/DevOps_(Learning)-2496ED?style=flat-square&logo=docker&logoColor=white"/>
+![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square&logo=plotly&logoColor=white)
+![Seaborn](https://img.shields.io/badge/Seaborn-4C9BC4?style=flat-square&logo=python&logoColor=white)
 
-**Databases**<br/>
-<img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/>
+**AI & Machine Learning**
 
-**Tools**<br/>
-<img src="https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black"/>
-<img src="https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white"/>
-<img src="https://img.shields.io/badge/Canva-00C4CC?style=flat-square&logo=canva&logoColor=white"/>
+![Machine Learning](https://img.shields.io/badge/Machine_Learning-70A5FD?style=flat-square&logo=scikitlearn&logoColor=white)
+![Deep Learning](https://img.shields.io/badge/Deep_Learning-BF91F3?style=flat-square&logo=python&logoColor=white)
+![Generative AI](https://img.shields.io/badge/Generative_AI-38BDAE?style=flat-square&logo=openai&logoColor=white)
+![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-8B5CF6?style=flat-square&logo=anthropic&logoColor=white)
+![AI Agents](https://img.shields.io/badge/AI_Agents-EC4899?style=flat-square&logo=probot&logoColor=white)
+
+**Cloud & DevOps**
+
+![Render](https://img.shields.io/badge/Render-46E3B7?style=flat-square&logo=render&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![DevOps](https://img.shields.io/badge/DevOps-Fundamentals-0A66C2?style=flat-square&logo=githubactions&logoColor=white)
+
+**Databases**
+
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+
+**Tools**
+
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
+![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white)
+![Canva](https://img.shields.io/badge/Canva-00C4CC?style=flat-square&logo=canva&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
 
 </div>
 
 ---
 
+<!-- ═══════════ 5 + 6. GITHUB STATS + TOP LANGUAGES ═══════════ -->
 ## 📊 GitHub Stats
 
 <div align="center">
   <a href="https://github.com/sairubeshkannaravi-lgtm">
-    <img height="180" src="https://github-readme-stats.vercel.app/api?username=sairubeshkannaravi-lgtm&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&bg_color=0d1117&title_color=70a5fd&icon_color=bf91f3&text_color=c9d1d9&border_radius=10" alt="GitHub stats"/>
+    <img height="180" src="https://github-readme-stats.vercel.app/api?username=sairubeshkannaravi-lgtm&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&bg_color=0d1117&title_color=70a5fd&icon_color=bf91f3&text_color=c9d1d9&border_radius=10" alt="GitHub Stats" />
   </a>
   <a href="https://github.com/sairubeshkannaravi-lgtm">
-    <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sairubeshkannaravi-lgtm&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=70a5fd&text_color=c9d1d9&langs_count=8&border_radius=10" alt="Top languages"/>
+    <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sairubeshkannaravi-lgtm&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=70a5fd&text_color=c9d1d9&langs_count=8&border_radius=10" alt="Top Languages" />
   </a>
 </div>
 
+<!-- ═══════════ 7. STREAK STATS ═══════════ -->
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=sairubeshkannaravi-lgtm&theme=tokyonight-duo&hide_border=true&background=0D1117&ring=70A5FD&fire=BF91F3&currStreakLabel=70A5FD&sideLabels=38BDAE&dates=8B949E&currStreakNum=C9D1D9&sideNums=C9D1D9&stroke=0D1117&border_radius=10" alt="GitHub streak"/>
-</div>
-
-<br/>
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=sairubeshkannaravi-lgtm&theme=tokyo-night&bg_color=0d1117&color=70a5fd&line=bf91f3&point=38bdae&area=true&hide_border=true" alt="Contribution activity graph" width="100%"/>
+  <img src="https://streak-stats.demolab.com?user=sairubeshkannaravi-lgtm&theme=tokyonight-duo&hide_border=true&background=0D1117&ring=70A5FD&fire=BF91F3&currStreakLabel=70A5FD&sideLabels=38BDAE&dates=8B949E&currStreakNum=C9D1D9&sideNums=C9D1D9&stroke=0D1117&border_radius=10" alt="GitHub Streak" />
 </div>
 
 ---
 
+<!-- ═══════════ 8. ACTIVITY GRAPH ═══════════ -->
+## 📈 Contribution Activity
+
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=sairubeshkannaravi-lgtm&theme=tokyo-night&bg_color=0d1117&color=70a5fd&line=bf91f3&point=38bdae&area=true&hide_border=true" alt="Activity Graph" width="100%" />
+</div>
+
+---
+
+<!-- ═══════════ 9. TROPHY WALL ═══════════ -->
 ## 🏆 Trophy Wall
 
 <div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=sairubeshkannaravi-lgtm&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=7&margin-w=4" alt="GitHub trophies"/>
+  <img src="https://github-profile-trophy.vercel.app/?username=sairubeshkannaravi-lgtm&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=7&margin-w=4" alt="GitHub Trophies" />
 </div>
 
 ---
 
+<!-- ═══════════ 10. WORK EXPERIENCE ═══════════ -->
 ## 💼 Work Experience
 
 <details open>
-<summary><b>🤖 AI Engineer</b> — DigiDARA Technologies Pvt. Ltd. &nbsp;|&nbsp; 04/2026 – Present &nbsp;|&nbsp; Tiruchirappalli</summary>
+<summary><b>🤖 DigiDARA Technologies Pvt. Ltd.</b> — AI Engineer &nbsp;|&nbsp; 04/2026 – Present &nbsp;|&nbsp; Tiruchirappalli</summary>
 <br/>
 
-> `Python` · `Machine Learning` · `Deep Learning` · `Generative AI` · `LLMs` · `Chatbots` · `CRM`
+> `Python` · `Machine Learning` · `Deep Learning` · `Generative AI` · `LLMs` · `AI Chatbots` · `AI-powered CRM`
 
-- Develop, train, and evaluate Machine Learning and Deep Learning models.
-- Build AI-powered applications using Python and relevant AI frameworks.
-- Develop and integrate Generative AI solutions using LLMs.
-- Build AI chatbots, intelligent assistants, and AI-powered CRM solutions.
+- Develop, train, and evaluate **Machine Learning and Deep Learning models**
+- Build **AI-powered applications** using Python and relevant AI frameworks
+- Develop and integrate **Generative AI solutions using LLMs**
+- Build **AI chatbots, intelligent assistants, and AI-powered CRM solutions**
 
 </details>
 
 <details>
-<summary><b>📈 Data Analyst Intern</b> — DigiDARA Technologies Pvt. Ltd. &nbsp;|&nbsp; 09/2024 – 03/2025 &nbsp;|&nbsp; Tiruchirappalli</summary>
+<summary><b>📊 DigiDARA Technologies Pvt. Ltd.</b> — Data Analyst Intern &nbsp;|&nbsp; 09/2025 – 03/2026 &nbsp;|&nbsp; Tiruchirappalli</summary>
 <br/>
 
-> `Python` · `Excel` · `Power BI` · `EDA` · `Predictive Modeling` · `Automation`
+> `Python` · `Excel` · `Power BI` · `EDA` · `Data Cleaning` · `Predictive Modeling`
 
-- Collected, cleaned, and preprocessed data using Python and Excel.
-- Performed exploratory data analysis (EDA) to identify patterns and insights.
-- Created interactive dashboards in Power BI.
-- Automated workflows, **reducing data processing time by 15%**.
-- Supported predictive modeling and data-driven reports for business teams.
+- Collected, cleaned, and preprocessed data using **Python and Excel**
+- Performed **exploratory data analysis (EDA)** to identify patterns and insights
+- Created **interactive dashboards in Power BI**
+- Automated workflows, **reducing data processing time by 15%**
+- Supported predictive modeling and data-driven reports for business teams
 
 </details>
 
 <details>
-<summary><b>🧠 AI & ML Product Development Intern</b> — NeuraAI Solutions Private Limited &nbsp;|&nbsp; 07/2024 – 08/2024 &nbsp;|&nbsp; Tiruchengode</summary>
+<summary><b>🧠 NeuraAI Solutions Private Limited</b> — AI & ML Product Development Intern &nbsp;|&nbsp; 07/2024 – 08/2024 &nbsp;|&nbsp; Tiruchengode</summary>
 <br/>
 
 > `Python` · `Machine Learning` · `EDA` · `Data Preprocessing`
 
-- Assisted in AI & ML product development and data preprocessing.
-- Conducted EDA and supported model training and evaluation.
-- Implemented ML concepts using Python.
-- Collaborated on AI product workflows and documentation.
+- Assisted in **AI & ML product development** and data preprocessing
+- Conducted **EDA** and supported model training and evaluation
+- Implemented ML concepts using **Python**
+- Collaborated on AI product workflows and documentation
 
 </details>
 
 ---
 
+<!-- ═══════════ 11. FEATURED PROJECTS ═══════════ -->
 ## 🚀 Featured Projects
 
 <div align="center">
 
 | Project | Stack | Highlights |
-|:--|:--|:--|
-| 🚦 **[Spatiotemporal Transfer Learning with Mixture of Experts for Traffic Flow Prediction](https://github.com/sairubeshkannaravi-lgtm)** | `Python` `CNN` `LSTM` `Attention` `Mixture of Experts` | CNN-LSTM-Attention + MoE model capturing spatial & temporal traffic patterns. Transfer learning and domain adaptation improved short-term forecasting accuracy by **15–25%** over baselines. **IEEE published.** |
-| 📊 **[Sales & Profit Performance Dashboard](https://github.com/sairubeshkannaravi-lgtm)** | `Power BI` `DAX` `Power Query` | Interactive dashboard analysing sales, revenue, profit, targets, customers, categories and regional performance with DAX KPIs, dynamic slicers and drill-down analysis. |
-| 🏍️ **[Royal Enfield Demand Prediction Web App](https://github.com/sairubeshkannaravi-lgtm)** | `Python` `Flask` `Scikit-learn` `Linear Regression` | Flask-based ML web app predicting bike demand from real-time user inputs, with model predictions, data visualization and a responsive frontend–backend API. |
+|:--------|:------|:-----------|
+| **[Spatiotemporal Transfer Learning with Mixture of Experts](https://ieeexplore.ieee.org/document/11200920)** | `Python` `CNN` `LSTM` `Attention` `Mixture of Experts` | CNN-LSTM-Attention + MoE model for traffic flow prediction; transfer learning and domain adaptation improved short-term forecasting accuracy by **15–25%** over baselines; **IEEE-published** |
+| **[Sales & Profit Performance Dashboard](https://github.com/sairubeshkannaravi-lgtm)** | `Power BI` `DAX` `Power Query` | Interactive dashboard covering sales, revenue, profit, targets, customers, categories, and regional performance with DAX-driven KPIs, dynamic slicers, and drill-down analysis |
+| **[Royal Enfield Demand Prediction](https://github.com/sairubeshkannaravi-lgtm)** | `Flask` `Scikit-learn` `Linear Regression` | ML web app predicting bike demand from real-time user inputs, with model predictions, data visualization, and a responsive frontend-backend API |
+| **[Instagram Insights Dashboard](https://github.com/sairubeshkannaravi-lgtm)** | `Power BI` `DAX` `Power Query` | Analyzes likes, comments, engagement rate, and post-level performance with KPI cards, slicers, and trend analysis |
+| **[Library Management System](https://github.com/sairubeshkannaravi-lgtm)** | `Python` `Flask` | Book addition, borrowing, returning, and real-time availability tracking with role-based Student/Teacher actions |
+| **[ATM Management System](https://github.com/sairubeshkannaravi-lgtm)** | `Python` `MySQL` | Secure authentication, real-time balance updates, transaction logging, and SQL-based mini-statements |
+| **[Searchable Encryption on Cloud](https://github.com/sairubeshkannaravi-lgtm)** | `Python` `Fernet` `Streamlit` | Keyword-based encrypted search over cloud-stored data, ensuring confidentiality, integrity, and secure access |
 
 </div>
-
-<details>
-<summary><b>More projects</b></summary>
-<br/>
-
-<div align="center">
-
-| Project | Stack | Highlights |
-|:--|:--|:--|
-| 📸 **Instagram Insights Dashboard** | `Power BI` `DAX` `Power Query` | Analyses likes, comments, engagement rate and post-level performance with KPI cards, slicers and trend analysis. |
-| 🏧 **ATM Management System** | `Python` `MySQL` | Secure authentication, real-time balance updates, deposits/withdrawals, transaction logging and SQL-based mini-statements. |
-| 📚 **Library Management System** | `Python` `Flask` | Book addition, borrowing, returning and real-time availability tracking with role-based Student/Teacher actions. |
-| 🔐 **Searchable Encryption on Cloud** | `Python` `Fernet` `Streamlit` | Keyword-based encrypted search over cloud-stored data ensuring confidentiality, integrity and secure access. |
-
-</div>
-
-</details>
 
 ---
 
-## 🎖️ Achievements
+<!-- ═══════════ 12. ACHIEVEMENTS ═══════════ -->
+## 🏅 Achievements
 
 <div align="center">
 
 | | Achievement | Details |
-|:-:|:--|:--|
-| 📄 | **IEEE Published Researcher** | Published a 2025 IEEE conference paper on a spatiotemporal transfer learning framework with Mixture of Experts for traffic flow prediction across heterogeneous road networks. |
-| 📈 | **15–25% Forecast Accuracy Gain** | Improved short-term traffic forecasting accuracy over baseline models using transfer learning and domain adaptation. |
-| ⚡ | **15% Faster Data Processing** | Automated workflows during the Data Analyst internship at DigiDARA Technologies. |
-| 🎓 | **Certifications** | Exploratory Data Analysis for Machine Learning · Introduction to Project Management · Introduction to DevOps · UI/UX Design using Canva |
+|:-:|:------------|:--------|
+| 📄 | **IEEE Published Researcher** | Published a conference paper (2025) on spatiotemporal transfer learning with Mixture of Experts for traffic flow prediction across heterogeneous road networks |
+| 📈 | **Forecasting Accuracy Gain** | Improved short-term traffic forecasting accuracy by **15–25%** over baseline models |
+| ⚡ | **Workflow Automation** | Reduced data processing time by **15%** through automated workflows at DigiDARA Technologies |
+| 📊 | **Power BI Dashboards** | Built **2 end-to-end Power BI dashboards** (Instagram Insights, Sales & Profit Performance) with DAX, Power Query, and drill-down analysis |
+| 🎓 | **Certifications** | Exploratory Data Analysis for Machine Learning · Introduction to DevOps · Introduction to Project Management · UI/UX Design using Canva |
 
 </div>
 
 ---
 
+<!-- ═══════════ 13. EDUCATION + CURRENTLY LEARNING + FOOTER ═══════════ -->
 ## 🎓 Education
 
 <div align="center">
 
 | Degree | Institution | Year | Score |
-|:--|:--|:-:|:-:|
-| Master of Computer Applications | K.S.R College of Engineering | 2023 – 2025 | 89 |
-| Bachelor of Computer Applications | Nandha Arts and Science College | 2020 – 2023 | 81 |
+|:-------|:------------|:----:|:-----:|
+| Master of Computer Applications (MCA) | K.S.R College of Engineering | 09/2023 – 06/2025 | — |
+| Bachelor of Computer Applications (BCA) | Nandha Arts and Science College | 07/2020 – 06/2023 | — |
 
 </div>
 
 ## 🌱 Currently Learning
 
-```
-🤖 Agentic AI           → AI agents, tool use, multi-step workflows, orchestration
-🧠 Generative AI        → LLM integration, prompt engineering, chatbots, intelligent assistants
-💼 AI-powered CRM       → Conversational automation, customer insights
-🔁 DevOps Fundamentals  → CI/CD basics, automation, deployment workflows
-📊 Advanced Analytics   → Predictive modeling, DAX, dashboard storytelling
+```text
+🤖 Agentic AI        → AI Agent Development, Multi-step Reasoning, Tool Use
+🧠 Generative AI     → LLM Integration, Advanced Prompt Design, Chatbots & Assistants
+🏢 AI-powered CRM    → Intelligent Automation, Lead Insights, Conversational Interfaces
+🧱 Deep Learning     → CNN, LSTM, Attention, Mixture of Experts, Transfer Learning
+⚙️ DevOps            → CI/CD Fundamentals, Deployment Workflows
 ```
 
-## 📫 Let's Connect
+---
 
 <div align="center">
 
-<a href="mailto:sairubeshkannaravi@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white"/></a>
-<a href="https://www.linkedin.com/in/YOUR_LINKEDIN_SLUG"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white"/></a>
-<a href="YOUR_PORTFOLIO_URL"><img src="https://img.shields.io/badge/Portfolio-70A5FD?style=flat-square&logo=googlechrome&logoColor=white"/></a>
+**💬 Let's connect, I'm always open to AI, GenAI, and data analytics collaborations!**
 
-<br/><br/>
-
-*"Turn data into insights, and insights into intelligent systems."* ✨
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rubeshkannaravichandran)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:sairubeshkannaravi@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-70A5FD?style=flat-square&logo=render&logoColor=white)](https://portfolio1-0nk0.onrender.com/)
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer&animation=twinkling" width="100%" alt="footer wave"/>
+![Footer](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer&animation=twinkling)
