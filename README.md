@@ -113,12 +113,15 @@ class RubeshkannaRavichandran:
   <a href="https://github.com/sairubeshkannaravi-lgtm?tab=followers"><img src="https://img.shields.io/github/followers/sairubeshkannaravi-lgtm?style=flat-square&logo=github&color=70a5fd&labelColor=0d1117" alt="Followers" /></a>
   <a href="https://github.com/sairubeshkannaravi-lgtm?tab=repositories"><img src="https://img.shields.io/badge/Repositories-View_All-bf91f3?style=flat-square&logo=github&labelColor=0d1117" alt="Repositories" /></a>
   <br/><br/>
-  <a href="https://github.com/sairubeshkannaravi-lgtm">
-    <img height="180" src="https://github-readme-stats-sigma-five.vercel.app/api?username=sairubeshkannaravi-lgtm&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&bg_color=0d1117&title_color=70a5fd&icon_color=bf91f3&text_color=c9d1d9&border_radius=10" alt="GitHub Stats" />
-  </a>
-  <a href="https://github.com/sairubeshkannaravi-lgtm">
-    <img height="180" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=sairubeshkannaravi-lgtm&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=70a5fd&text_color=c9d1d9&langs_count=8&border_radius=10" alt="Top Languages" />
-  </a>
+  <img src="https://img.shields.io/badge/Role-AI_Engineer-70a5fd?style=for-the-badge&labelColor=0d1117" alt="Role" />
+  <img src="https://img.shields.io/badge/Experience-3_Roles-bf91f3?style=for-the-badge&labelColor=0d1117" alt="Experience" />
+  <img src="https://img.shields.io/badge/Projects-7-38bdae?style=for-the-badge&labelColor=0d1117" alt="Projects" />
+  <img src="https://img.shields.io/badge/Publications-1_IEEE_Paper-00629B?style=for-the-badge&labelColor=0d1117" alt="Publications" />
+  <br/><br/>
+  <b>Top Languages</b><br/>
+  <img src="https://img.shields.io/badge/Python-Primary-3776AB?style=flat-square&logo=python&logoColor=white&labelColor=0d1117" alt="Python" />
+  <img src="https://img.shields.io/badge/SQL-MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white&labelColor=0d1117" alt="SQL" />
+  <img src="https://img.shields.io/badge/DAX-Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=white&labelColor=0d1117" alt="DAX" />
 </div>
 
 <!-- ═══════════ 7. STREAK STATS ═══════════ -->
