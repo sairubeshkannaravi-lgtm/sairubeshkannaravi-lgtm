@@ -1,7 +1,7 @@
 <!-- ═══════════ 1. HERO BANNER ═══════════ -->
 <div align="center">
 
-![Header](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Rubeshkanna%20Ravichandran&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=AI%20Engineer%20%7C%20Generative%20AI%20%26%20Agentic%20AI%20Developer%20%7C%20Data%20Analyst&descAlignY=62&descSize=16)
+![Header](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Rubeshkanna%20Ravichandran&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=AI%20Engineer%20-%20Generative%20AI%20-%20Agentic%20AI%20-%20Data%20Analyst&descAlignY=62&descSize=16)
 
 <!-- ═══════════ 2. TYPING HEADER ═══════════ -->
 <a href="https://github.com/sairubeshkannaravi-lgtm">
@@ -132,7 +132,7 @@ class RubeshkannaRavichandran:
 ## 📈 Contribution Activity
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=sairubeshkannaravi-lgtm&theme=tokyo-night&bg_color=0d1117&color=70a5fd&line=bf91f3&point=38bdae&area=true&hide_border=true" alt="Activity Graph" width="100%" />
+  <a href="https://github.com/sairubeshkannaravi-lgtm"><img src="https://ghchart.rshah.org/70a5fd/sairubeshkannaravi-lgtm" alt="Contribution Chart" width="95%" /></a>
 </div>
 
 ---
@@ -141,7 +141,13 @@ class RubeshkannaRavichandran:
 ## 🏆 Trophy Wall
 
 <div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=sairubeshkannaravi-lgtm&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=7&margin-w=4" alt="GitHub Trophies" />
+  <img src="https://img.shields.io/badge/%F0%9F%93%84_IEEE-Published_Researcher-00629B?style=for-the-badge&labelColor=0d1117" alt="IEEE" />
+  <img src="https://img.shields.io/badge/%F0%9F%93%88_Forecasting-15--25%25_Accuracy_Gain-70a5fd?style=for-the-badge&labelColor=0d1117" alt="Accuracy" />
+  <img src="https://img.shields.io/badge/%E2%9A%A1_Automation-15%25_Faster_Processing-bf91f3?style=for-the-badge&labelColor=0d1117" alt="Automation" />
+  <br/>
+  <img src="https://img.shields.io/badge/%F0%9F%93%8A_Power_BI-2_Dashboards-F2C811?style=for-the-badge&labelColor=0d1117" alt="Power BI" />
+  <img src="https://img.shields.io/badge/%F0%9F%9A%80_Projects-7_Built-38bdae?style=for-the-badge&labelColor=0d1117" alt="Projects" />
+  <img src="https://img.shields.io/badge/%F0%9F%8E%93_Certificates-4_Earned-8B5CF6?style=for-the-badge&labelColor=0d1117" alt="Certificates" />
 </div>
 
 ---
