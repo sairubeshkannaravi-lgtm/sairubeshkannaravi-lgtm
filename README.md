@@ -110,11 +110,14 @@ class RubeshkannaRavichandran:
 ## 📊 GitHub Stats
 
 <div align="center">
+  <a href="https://github.com/sairubeshkannaravi-lgtm?tab=followers"><img src="https://img.shields.io/github/followers/sairubeshkannaravi-lgtm?style=flat-square&logo=github&color=70a5fd&labelColor=0d1117" alt="Followers" /></a>
+  <a href="https://github.com/sairubeshkannaravi-lgtm?tab=repositories"><img src="https://img.shields.io/badge/Repositories-View_All-bf91f3?style=flat-square&logo=github&labelColor=0d1117" alt="Repositories" /></a>
+  <br/><br/>
   <a href="https://github.com/sairubeshkannaravi-lgtm">
-    <img height="180" src="https://github-readme-stats.vercel.app/api?username=sairubeshkannaravi-lgtm&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&bg_color=0d1117&title_color=70a5fd&icon_color=bf91f3&text_color=c9d1d9&border_radius=10" alt="GitHub Stats" />
+    <img height="180" src="https://github-readme-stats-sigma-five.vercel.app/api?username=sairubeshkannaravi-lgtm&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&bg_color=0d1117&title_color=70a5fd&icon_color=bf91f3&text_color=c9d1d9&border_radius=10" alt="GitHub Stats" />
   </a>
   <a href="https://github.com/sairubeshkannaravi-lgtm">
-    <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sairubeshkannaravi-lgtm&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=70a5fd&text_color=c9d1d9&langs_count=8&border_radius=10" alt="Top Languages" />
+    <img height="180" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=sairubeshkannaravi-lgtm&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=70a5fd&text_color=c9d1d9&langs_count=8&border_radius=10" alt="Top Languages" />
   </a>
 </div>
 
