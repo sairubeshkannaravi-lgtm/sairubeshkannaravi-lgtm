@@ -273,8 +273,8 @@ pie showData title Projects by Domain
 
 | Degree | Institution | Year | Score |
 |:-------|:------------|:----:|:-----:|
-| Master of Computer Applications (MCA) | K.S.R College of Engineering | 09/2023 – 06/2025 | — |
-| Bachelor of Computer Applications (BCA) | Nandha Arts and Science College | 07/2020 – 06/2023 | — |
+| Master of Computer Applications (MCA) | K.S.R College of Engineering | 09/2023 – 06/2025 | 89 |
+| Bachelor of Computer Applications (BCA) | Nandha Arts and Science College | 07/2020 – 06/2023 | 87 |
 
 </div>
 
