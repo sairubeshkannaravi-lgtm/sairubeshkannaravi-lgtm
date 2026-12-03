@@ -5,7 +5,7 @@
 
 <!-- ═══════════ 2. TYPING HEADER ═══════════ -->
 <a href="https://github.com/sairubeshkannaravi-lgtm">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=3000&pause=1000&color=70A5FD&center=true&vCenter=true&width=750&lines=Hi+%F0%9F%91%8B+I'm+Rubeshkanna+Ravichandran;AI+Engineer+%40+DigiDARA+Technologies;Generative+AI+%2B+Agentic+AI+Developer;IEEE-Published+Researcher+%7C+Power+BI+Developer" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=3000&pause=1200&color=70A5FD&center=true&vCenter=true&width=800&height=50&lines=Hi+%F0%9F%91%8B+I'm+Rubeshkanna+Ravichandran;AI+Engineer+%40+DigiDARA+Technologies;Generative+AI+%2B+Agentic+AI+Developer;IEEE+Published+Researcher;Power+BI+Developer" alt="Typing SVG" />
 </a>
 
 <br/>
@@ -151,6 +151,36 @@ class RubeshkannaRavichandran:
   <img src="https://img.shields.io/badge/%F0%9F%93%8A_Power_BI-2_Dashboards-F2C811?style=for-the-badge&labelColor=0d1117" alt="Power BI" />
   <img src="https://img.shields.io/badge/%F0%9F%9A%80_Projects-7_Built-38bdae?style=for-the-badge&labelColor=0d1117" alt="Projects" />
   <img src="https://img.shields.io/badge/%F0%9F%8E%93_Certificates-4_Earned-8B5CF6?style=for-the-badge&labelColor=0d1117" alt="Certificates" />
+</div>
+
+---
+
+<!-- ═══════════ GRAPHS (native Mermaid, rendered by GitHub) ═══════════ -->
+## 📉 Career Timeline & Project Breakdown
+
+<div align="center">
+
+```mermaid
+gantt
+    title Education & Career Timeline
+    dateFormat YYYY-MM
+    axisFormat %b %Y
+    section Education
+    BCA - Nandha Arts and Science College :2020-07, 2023-06
+    MCA - K.S.R College of Engineering    :2023-09, 2025-06
+    section Experience
+    AI and ML Intern - NeuraAI            :2024-07, 2024-08
+    Data Analyst Intern - DigiDARA        :2025-09, 2026-03
+    AI Engineer - DigiDARA                :2026-04, 2026-12
+```
+
+```mermaid
+pie showData title Projects by Domain
+    "Machine Learning and AI" : 2
+    "Power BI Analytics" : 2
+    "Python and Database Apps" : 3
+```
+
 </div>
 
 ---
